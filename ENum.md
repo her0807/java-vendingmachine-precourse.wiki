@@ -1,0 +1,1 @@
+https://velog.io/@leyuri/Java-%EC%83%81%EC%88%98%EC%99%80-enum
